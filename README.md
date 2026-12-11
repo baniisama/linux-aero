@@ -36,10 +36,10 @@ linux-aero/
 ISO tidak disimpan di repositori ini karena ukurannya (5,11 GiB) melebihi batas GitHub. Gunakan tautan di bagian Unduhan.
 
 ## Unduhan
-ISO: [[TAUTAN ISO]](https://drive.google.com/file/d/1IeqCSiIp1J3grO6H-AcbbmTf1H8BeiNt/view?usp=sharing)
-Nama berkas: Frutiger_linuxv3.iso
-Ukuran: 5,11 GiB (5.481.586.688 byte)
-Checksum MD5: d4eb2ff6d697a89b05b4ea839b959e2c
+- ISO: [[TAUTAN ISO]](https://drive.google.com/file/d/1IeqCSiIp1J3grO6H-AcbbmTf1H8BeiNt/view?usp=sharing)
+- Nama berkas: Frutiger_linuxv3.iso
+- Ukuran: 5,11 GiB (5.481.586.688 byte)
+- Checksum MD5: d4eb2ff6d697a89b05b4ea839b959e2c
 
 ## Lisensi
 
