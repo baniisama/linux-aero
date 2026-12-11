@@ -1,0 +1,8 @@
+*.iso
+*.md5
+*.squashfs
+*.tar.gz
+custom-root/
+custom-disk/
+original-disk/
+wallpaper/
