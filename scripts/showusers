@@ -1,0 +1,5 @@
+#!/bin/sh
+echo "=== USERS ==="; getent passwd | awk -F: '$3>=1000 && $3<65000 {print $1}'
+echo; echo "=== GROUPS ==="; getent group students
+echo; echo "=== ADMINS (master) ==="; getent group sudo
+echo; echo "=== SHARED FOLDER ==="; ls -ld /srv/shared

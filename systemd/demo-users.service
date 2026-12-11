@@ -1,0 +1,9 @@
+[Unit]
+Description=Create demo users
+After=local-fs.target
+Before=display-manager.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/make-demo-users.sh
+[Install]
+WantedBy=multi-user.target

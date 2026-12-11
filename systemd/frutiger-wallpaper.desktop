@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Frutiger Aero Wallpaper
+Exec=/usr/local/bin/frutiger-wallpaper.sh
+X-KDE-autostart-phase=2

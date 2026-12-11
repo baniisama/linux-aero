@@ -1,0 +1,15 @@
+[Desktops]
+Id_1=b3af894c-d463-4383-b2d7-f2855c9a0a50
+Number=1
+Rows=1
+
+[Tiling][b3af894c-d463-4383-b2d7-f2855c9a0a50][556caa1a-d0f3-4bc2-bae8-52190622fef9]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Xwayland]
+Scale=1
+
+[org.kde.kdecoration2]
+library=org.kde.kwin.aurorae.v2
+theme=__aurorae__svg__exposeair
